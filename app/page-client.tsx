@@ -174,31 +174,7 @@ export function PageClient() {
           </div>
         </section>
 
-        {/* Stats Section */}
-        <section id="stats" className="py-16 md:py-24 bg-primary/5 border-y border-border">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
-              {[
-                { label: "Verified Vendors", value: "500+" },
-                { label: "Happy Customers", value: "10K+" },
-                { label: "Average Rating", value: "4.9★" },
-              ].map((stat, index) => (
-                <div
-                  key={index}
-                  className={`text-center animate-fade-in ${
-                    visibleSections.has("stats") ? "opacity-100" : "opacity-0"
-                  }`}
-                  style={{ animationDelay: `${index * 100}ms` }}
-                >
-                  <div className="font-display text-4xl md:text-5xl font-bold text-primary mb-2 animate-pulse-soft">
-                    {stat.value}
-                  </div>
-                  <p className="text-foreground/70 text-lg">{stat.label}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* Stats section removed */}
 
         {/* Testimonials Section */}
         <section id="testimonials" className="py-16 md:py-24 bg-background">
